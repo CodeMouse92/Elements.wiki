@@ -1,0 +1,1 @@
+Copyright ⓒ 2017 Jason C. McDonald. All Rights Reserved.
