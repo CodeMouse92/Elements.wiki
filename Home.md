@@ -26,7 +26,7 @@ In other words, I'm building this my way, on my time.
 
 ## Where to Find Me
 
-If you want to chat with me about the Elements project, you can usually find me on Freenode IRC as CodeMouse92__. Look for me in #ubuntu-offtopic or #python-offtopic.
+If you want to chat with me about the Elements project, you can usually find me on Freenode IRC as "CodeMouse92__". Look for me in #ubuntu-offtopic or #python-offtopic.
 
 ## Technical Details
 
