@@ -30,4 +30,4 @@ If you want to chat with me about the Elements project, you can usually find me 
 
 ## Technical Details
 
-I'm developing Elements using Python 3, using Qt5. My main target platform is Ubuntu, which is what I use, but it should presumably work well on Windows, Mac, and other Linux systems as well.
+I'm developing Elements using Python 3, using Qt5. My main target platform is Ubuntu, which is what I use, but it should presumably work well on other Linux systems as well. I don't care about supporting Windows or Mac.
