@@ -6,7 +6,7 @@ This project has two goals:
 
 In pursuit of these goals, I've set a few rules. Please don't let these discourage you from providing feedback, requesting features, reporting bugs, or submitting pull requests! **I'm just basically just a time lord operating in his own element, and I reserve the right to be eccentric, crazy, and/or grumpy.**
 
-1. I'll write code and add features when I feel like it. You cannot hurry me along. If it's taking too long in your opinion, fork the project.
+1. I'll write code and add features when I feel like it. You cannot hurry me along. If it's taking too long in your opinion, fork the project, I really don't mind.
 
 2. I may or may not get around to fixing bugs within your imagined timeline. If the bug annoys me, I'll fix it. If it doesn't, I'm probably going to procrastinate. (FYI, I'm far more likely to accept PRs that fix bugs.)
 
