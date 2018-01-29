@@ -18,11 +18,13 @@ I was originally going to call this project "Harmony," but that name was already
 
 ## Development Plans
 
-My whole goal is to create a music player that *I* like. If others happen to like it, awesome! If not, there are dozens of alternatives.
+My whole goal is to create a music player that *I* like. If others happen to like it, awesome! If not, there are dozens of alternatives. You can see my current plans on [Planned Features](Planned-Features).
 
 This is also a personal project, so it is likely to be fairly slow moving. Most of my development time goes into my work, and I have several non-programming projects I juggle.
 
 In other words, I'm building this my way, on my time.
+
+For more information on my personal rules for this project, see [Tough Cookies](Tough-Cookies).
 
 ## Where to Find Me
 
