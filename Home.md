@@ -26,8 +26,8 @@ In other words, I'm building this my way, on my time.
 
 ## Where to Find Me
 
-If you want to chat with me about the Elements project, you can usually find me on Freenode IRC as "CodeMouse92__". Look for me in #ubuntu-offtopic or #python-offtopic.
+If you want to chat with me about the Elements project, you can usually find me on Freenode IRC as "CodeMouse92__". Look for me in #ubuntu-offtopic, #python-offtopic, or ##c++-share.
 
 ## Technical Details
 
-I'm developing Elements using Python3 and Kivy. My main target platform is Ubuntu 16.04 LTS, which is what I use, but it should presumably work well on Windows, Mac, and other Linux systems as well.
+I'm developing Elements using Python 3, using Qt5. My main target platform is Ubuntu, which is what I use, but it should presumably work well on Windows, Mac, and other Linux systems as well.
