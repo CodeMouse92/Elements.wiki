@@ -2,6 +2,8 @@
 
 [Planned Features](Planned-Features)
 
+[Tough Cookies](Tough-Cookies)
+
 [Licensing FAQs](Licensing-FAQs)
 
 ---
