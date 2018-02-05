@@ -30,6 +30,7 @@ Since the GPL-3 *does* have a clause that allows one to include code under many 
 
 The libraries I use have various licenses. You should look at each for more information. In general, though...
 
-* PyQt (and thus Qt5 by extension) is licensed under the GPL-3.
-* mutagen is licensed under the GPL-3.
+* `PyQt5` (and thus Qt5 by extension) is licensed under the GPL-3.
+* `mutagen` is licensed under the GPL-3.
+* `sqlite3` is licensed under zlib/libpng.
 * (More included libraries inevitably coming soon.)
