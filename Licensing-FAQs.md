@@ -6,7 +6,7 @@ You will encounter two licenses within Elements.
 
 - **The whole project is licensed under GPL-3.** This is necessary because I use a nifty library called 'mutagen'.
 
-- **Certain files** are licensed under the BSD-3.** I'm allowed to do this under the terms of the GPL.
+- **Certain files are licensed under the BSD-3.** I'm allowed to do this under the terms of the GPL.
 
 ## What Does This Mean?
 
@@ -30,5 +30,6 @@ Since the GPL-3 *does* have a clause that allows one to include code under many 
 
 The libraries I use have various licenses. You should look at each for more information. In general, though...
 
-* Qt5 is licensed under the LGPL-3.
+* PyQt (and thus Qt5 by extension) is licensed under the GPL-3.
 * mutagen is licensed under the GPL-3.
+* (More included libraries inevitably coming soon.)
