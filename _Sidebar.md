@@ -2,7 +2,7 @@
 
 [Planned Features](Planned-Features)
 
-[Tough Cookies](Tough-Cookies)
+[Library Database Layout](Library-Database-Layout)
 
 [Licensing FAQs](Licensing-FAQs)
 
