@@ -24,7 +24,7 @@ This is also a personal project, so it is likely to be fairly slow moving. Most 
 
 In other words, I'm building this my way, on my time.
 
-For more information on my personal rules for this project, see [Tough Cookies](Tough-Cookies).
+For more information on my personal rules for this project, see `CRANKY.md`.
 
 ## Where to Find Me
 
