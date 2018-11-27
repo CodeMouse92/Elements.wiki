@@ -28,7 +28,7 @@ For more information on my personal rules for this project, see `CRANKY.md`.
 
 ## Where to Find Me
 
-If you want to chat with me about the Elements project, you can usually find me on Freenode IRC as "CodeMouse92__". Look for me in #ubuntu-offtopic, #python-offtopic, or ##c++-share.
+If you want to chat with me about the Elements project, you can usually find me on Freenode IRC as "CodeMouse92__". Look for me in #ubuntu-offtopic, ##uncomment, or ##c++-friendly.
 
 ## Technical Details
 
