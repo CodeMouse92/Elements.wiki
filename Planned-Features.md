@@ -98,6 +98,7 @@ This is an overview of planned features.
   - Thumbs Up adds the current track to the target.
   - Thumbs Down removes the current track from the target if it's there; adds a "not <target>" property to prevent future suggestion.
   - "Undo Session" option to reverse changes made to a Mood or Activity.
+- Skip tracking: If a song has been frequently skipped, the user may be asked if they want to suppress the song.
 
 ## Interface
 
