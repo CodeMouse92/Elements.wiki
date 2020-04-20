@@ -4,7 +4,7 @@ This is an overview of planned features.
 
 - GUI library: Qt5
 - Audio library: Qt5 (Gstreamer)
-- ID3 Tags: mutagen
+- ID3 Tags: ~~mutagen~~ [stagger](https://github.com/staggerpkg/stagger)
 
 ## Library
 
